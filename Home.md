@@ -12,7 +12,7 @@
 2. Каркас Maven приложения
 3. Каркас SB 2 приложения
 
-002 - Dependencies and source
+002 - Dependencies, repositories and source
 Типы зависимостей: api (compile), imlementation, compileOnly, testImplementation, annotationProcessor etc
 0. Repositories
 1. Source sets, how to define, where to use
@@ -27,4 +27,5 @@
 
 1. Создание таски для сборки архива с дистрибутивом
 2. Создание такски для сборки Docker образа
+3. Task dependencies
 
