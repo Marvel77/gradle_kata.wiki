@@ -1,18 +1,12 @@
 Список ката
 
-000 - Gradle Wrapper
+Gradle Wrapper
 
-001 - Creating multiproject build
+Creating multiproject build
 
-1. Базовый каркас в родительской директории
-* wrapper
-* build.gradle
-* settings.gradle
+Creating Spring Boot 2 build
 
-2. Каркас Maven приложения
-3. Каркас SB 2 приложения
-
-002 - Dependencies, repositories and source
+Dependencies, repositories and source
 Типы зависимостей: api (compile), imlementation, compileOnly, testImplementation, annotationProcessor etc
 0. Repositories
 1. Source sets, how to define, where to use
