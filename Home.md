@@ -7,6 +7,7 @@ Creating multiproject build
 Creating Spring Boot 2 build
 
 Dependencies, repositories and source
+
 Типы зависимостей: api (compile), imlementation, compileOnly, testImplementation, annotationProcessor etc
 0. Repositories
 1. Source sets, how to define, where to use
